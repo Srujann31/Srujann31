@@ -98,7 +98,7 @@ I'm passionate about AI, machine learning, automation, and building technology t
 <div align="left">
   <img src="https://skillicons.dev/icons?i=gcp&theme=dark" height="40" alt="Google Cloud" />
   <img width="8" />
-  <img src="https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" height="28" alt="n8n" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="32" alt="n8n" />
 </div>
 
 ###
@@ -106,9 +106,12 @@ I'm passionate about AI, machine learning, automation, and building technology t
 <h2 align="left">📊 GitHub Stats</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Srujann31&show_icons=true&theme=dracula&hide_border=true&hide=commits&hide_rank=true&custom_title=GitHub%20Overview" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Srujann31&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&custom_title=Public%20GitHub%20Stats" height="160" alt="Public GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srujann31&layout=compact&theme=dracula&hide_border=true" height="160" alt="Most Used Languages" />
 </div>
 
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Srujann31&theme=dracula&hide_border=true" alt="GitHub Contribution Streak" />
+</div>
 
-<p align="center"><a href="https://github.com/Srujann31">View public and private contribution activity</a></p>
+<p align="center"><b>367 repository commits</b> across 13 public and private repositories <br><sub>All authors · repository audit snapshot, December 19, 2026</sub></p>
