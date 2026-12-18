@@ -1,46 +1,136 @@
-![Welcome — Srujan Pawar](assets/welcome.svg)
 
-# Hey, I'm Srujan! 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&theme=cobalt" />
 
-I build software for the web and mobile, and I’m exploring how machine learning and automation can make everyday work easier.
+<h1 align="left">Hey, I'm Srujan! 👋</h1>
 
-[Browse my GitHub repositories](https://github.com/Srujann31?tab=repositories)
+<p align="left">
+I'm passionate about AI, machine learning, automation, and building technology that solves practical problems. I enjoy experimenting with emerging technologies, exploring new ideas, and transforming concepts into functional applications.
+</p>
 
-## About Me
+<h2 align="left">🎯 Current Focus</h2>
 
-I’m drawn to projects that make a routine task easier to complete. I like breaking a problem into small pieces, deciding what the data needs to capture, and building an interface someone can use without a walkthrough. For AI/ML, I’m especially interested in computer vision and in understanding where a model works well, where it fails, and how to test that before using it in an application.
+- Artificial Intelligence & Machine Learning
+- AI Agents & Workflow Automation
+- Generative AI & LLM Applications
+- Computer Vision & NLP
+- AI-powered Product Development
 
-## Current Focus
+<p align="left"><i>Curiosity drives me. Building is how I learn.</i></p>
 
-- **AI/ML** — Experimenting with computer vision in Python and evaluating models with clear baselines.
-- **Automation** — Using GitHub Actions to make repeatable repository tasks easier to run and check.
-- **Software development** — Building Java backends, Flutter interfaces, and web apps with straightforward user flows.
+###
 
-## Selected Projects
+<h2 align="left">🌐 Connect with Me</h2>
 
-| Project | What it does |
-| --- | --- |
-| [ResolveDesk](https://github.com/Srujann31/ResolveDesk) | Helps IT support teams prioritize tickets, review request history, and export resolution times. Built with Java, JDBC, and MySQL. |
-| [HabitFlow](https://github.com/Srujann31/habitflow) | A browser-based habit tracker built with JavaScript and local storage. [Try the demo](https://srujann31.github.io/habitflow/). |
-| [Chronos](https://github.com/Srujann31/News-app) | A Flutter news app with a sample feed and session bookmarks. |
+<div align="left">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" />
+</div>
 
-## Tech Stack
+###
 
-**Languages and web**  
-![Python](assets/stack/python.svg) ![Java](assets/stack/java.svg) ![C](assets/stack/c.svg) ![JavaScript](assets/stack/javascript.svg) ![SQL](assets/stack/sql.svg) ![HTML](assets/stack/html.svg) ![CSS](assets/stack/css.svg)
+<h2 align="left">💻 Programming Languages</h2>
 
-**AI / ML and data**  
-![TensorFlow](assets/stack/tensorflow.svg) ![Keras](assets/stack/keras.svg) ![Scikit-learn](assets/stack/scikit-learn.svg) ![OpenCV](assets/stack/opencv.svg) ![MediaPipe](assets/stack/mediapipe.svg) ![NumPy](assets/stack/numpy.svg) ![Pandas](assets/stack/pandas.svg) ![Matplotlib](assets/stack/matplotlib.svg)
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="Dart" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="R" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS" />
+</div>
 
-**Frameworks**  
-![Spring Boot](assets/stack/spring-boot.svg) ![Flutter](assets/stack/flutter.svg)
+###
 
-**Tools and automation**  
-![Git](assets/stack/git.svg) ![GitHub](assets/stack/github.svg) ![VS Code](assets/stack/vs-code.svg) ![Jupyter](assets/stack/jupyter.svg) ![MySQL](assets/stack/mysql.svg) ![GitHub Actions](assets/stack/github-actions.svg)
+<h2 align="left">🧠 Frameworks, Platforms & Libraries</h2>
 
-## GitHub Activity
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="TensorFlow" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" height="40" alt="Keras" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="Scikit-learn" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="OpenCV" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="Pandas" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="NumPy" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="40" alt="Matplotlib" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="Flutter" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="Spring Boot" />
+</div>
 
-<img src="assets/github-stats.svg" alt="GitHub statistics for Srujann31" width="360"> <img src="assets/languages.svg" alt="Most-used languages by code volume in Srujann31's public non-fork repositories" width="360">
+###
 
-![Animated Snake playing through Srujann31’s GitHub contribution calendar](assets/contribution-snake.svg)
+<h2 align="left">🛠️ Tools & Technologies</h2>
 
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="Jupyter" />
+</div>
+
+###
+
+<h2 align="left">📊 GitHub Stats</h2>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Srujann31&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srujann31&layout=compact&theme=dracula&hide_border=true" height="160" alt="Most Used Languages" />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Srujann31&theme=dracula&hide_border=true" alt="GitHub Streak" />
+</div>
+
+###
+
+<h2 align="left">👾 Contribution Arcade</h2>
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/pacman-output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Srujann31/Srujann31/pacman-output/pacman-contribution-graph.svg">
+</picture>
+
+###
+
+<h2 align="left">🐍 Contribution Snake</h2>
+
+<picture data-importer="snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg">
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg">
+</picture>
+
+###
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Srujann31.Srujann31" alt="Profile Views" />
+</div>
+
+###
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&theme=cobalt" />
