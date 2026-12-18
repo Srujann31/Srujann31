@@ -1,6 +1,3 @@
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=185&section=header&text=Srujan%20Pawar&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=AI%20%2F%20ML%20%7C%20Automation%20%7C%20Development&descSize=17&descAlignY=55" />
-
 <h1 align="left">Hey, I'm Srujan! 👋</h1>
 
 <p align="left">
@@ -109,32 +106,9 @@ I'm passionate about AI, machine learning, automation, and building technology t
 <h2 align="left">📊 GitHub Stats</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Srujann31&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Srujann31&show_icons=true&theme=dracula&hide_border=true&hide=commits&hide_rank=true&custom_title=GitHub%20Overview" height="160" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srujann31&layout=compact&theme=dracula&hide_border=true" height="160" alt="Most Used Languages" />
 </div>
 
-###
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Srujann31&theme=dracula&hide_border=true" alt="GitHub Streak" />
-</div>
-
-###
-
-<h2 align="left">🐍 Contribution Snake</h2>
-
-<picture data-importer="snake">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg?v=2">
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg?v=2">
-</picture>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Srujann31.Srujann31" alt="Profile Views" />
-</div>
-
-###
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=85&section=footer" />
+<p align="center"><a href="https://github.com/Srujann31">View public and private contribution activity</a></p>
