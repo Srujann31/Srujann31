@@ -1,20 +1,46 @@
-# Srujan Pawar
+![Welcome — Srujan Pawar](assets/welcome.svg)
 
-I build web and mobile applications with Java, JavaScript and Dart. I’m also studying [security operations](https://github.com/Srujann31/cybersecurity), with a focus on Windows event logs and KQL.
+# Hey, I'm Srujan! 👋
 
-## [ResolveDesk](https://github.com/Srujann31/ResolveDesk)
+I build software for the web and mobile, and I’m exploring how machine learning and automation can make everyday work easier.
 
-An IT helpdesk built with **Java 21, JDBC and MySQL**. A support team can prioritize incoming tickets, look up an employee’s previous requests and export resolution times to CSV.
+[Browse my GitHub repositories](https://github.com/Srujann31?tab=repositories)
 
-[![ResolveDesk showing open tickets, priority levels and seven days of activity](https://raw.githubusercontent.com/Srujann31/ResolveDesk/main/docs/screenshots/overview.png)](https://github.com/Srujann31/ResolveDesk)
+## About Me
 
-[Explore the architecture](https://github.com/Srujann31/ResolveDesk/blob/main/docs/ARCHITECTURE.md) · [View the ticket queue](https://github.com/Srujann31/ResolveDesk/blob/main/docs/screenshots/tickets.png) · [Read the test guide](https://github.com/Srujann31/ResolveDesk/blob/main/docs/TESTING.md)
+I’m drawn to projects that make a routine task easier to complete. I like breaking a problem into small pieces, deciding what the data needs to capture, and building an interface someone can use without a walkthrough. For AI/ML, I’m especially interested in computer vision and in understanding where a model works well, where it fails, and how to test that before using it in an application.
 
-## More projects
+## Current Focus
 
-| Project | What to try | Built with |
-| --- | --- | --- |
-| [Chronos](https://github.com/Srujann31/News-app) | Search the sample news feed and bookmark a story for later in the session. | Flutter, Riverpod |
-| [HabitFlow](https://github.com/Srujann31/habitflow) | [Track a habit](https://srujann31.github.io/habitflow/) and reload the page to see how the browser saves progress. | JavaScript, localStorage |
-| [Newphoria](https://github.com/Srujann31/Newphoria-final) | [Plan a trip](https://srujann31.github.io/Newphoria-final/input.html) to one of four destinations in India. | HTML, CSS, JavaScript |
-| [Music player UI](https://github.com/Srujann31/Spotify_clone) | [Search the library](https://srujann31.github.io/Spotify_clone/) and select a track to update the player. | JavaScript, CSS Grid |
+- **AI/ML** — Experimenting with computer vision in Python and evaluating models with clear baselines.
+- **Automation** — Using GitHub Actions to make repeatable repository tasks easier to run and check.
+- **Software development** — Building Java backends, Flutter interfaces, and web apps with straightforward user flows.
+
+## Selected Projects
+
+| Project | What it does |
+| --- | --- |
+| [ResolveDesk](https://github.com/Srujann31/ResolveDesk) | Helps IT support teams prioritize tickets, review request history, and export resolution times. Built with Java, JDBC, and MySQL. |
+| [HabitFlow](https://github.com/Srujann31/habitflow) | A browser-based habit tracker built with JavaScript and local storage. [Try the demo](https://srujann31.github.io/habitflow/). |
+| [Chronos](https://github.com/Srujann31/News-app) | A Flutter news app with a sample feed and session bookmarks. |
+
+## Tech Stack
+
+**Languages and web**  
+![Python](assets/stack/python.svg) ![Java](assets/stack/java.svg) ![C](assets/stack/c.svg) ![JavaScript](assets/stack/javascript.svg) ![SQL](assets/stack/sql.svg) ![HTML](assets/stack/html.svg) ![CSS](assets/stack/css.svg)
+
+**AI / ML and data**  
+![TensorFlow](assets/stack/tensorflow.svg) ![Keras](assets/stack/keras.svg) ![Scikit-learn](assets/stack/scikit-learn.svg) ![OpenCV](assets/stack/opencv.svg) ![MediaPipe](assets/stack/mediapipe.svg) ![NumPy](assets/stack/numpy.svg) ![Pandas](assets/stack/pandas.svg) ![Matplotlib](assets/stack/matplotlib.svg)
+
+**Frameworks**  
+![Spring Boot](assets/stack/spring-boot.svg) ![Flutter](assets/stack/flutter.svg)
+
+**Tools and automation**  
+![Git](assets/stack/git.svg) ![GitHub](assets/stack/github.svg) ![VS Code](assets/stack/vs-code.svg) ![Jupyter](assets/stack/jupyter.svg) ![MySQL](assets/stack/mysql.svg) ![GitHub Actions](assets/stack/github-actions.svg)
+
+## GitHub Activity
+
+<img src="assets/github-stats.svg" alt="GitHub statistics for Srujann31" width="360"> <img src="assets/languages.svg" alt="Most-used languages by code volume in Srujann31's public non-fork repositories" width="360">
+
+![Animated Snake playing through Srujann31’s GitHub contribution calendar](assets/contribution-snake.svg)
+
