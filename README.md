@@ -17,8 +17,8 @@ I'm passionate about AI, machine learning, automation, and building technology t
 <h2 align="left">🌐 Connect with Me</h2>
 
 <div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" />
+  <a href="https://www.linkedin.com/in/srujan-pawar-4443612b2/"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" /></a>
+  <a href="mailto:srujan2431@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" /></a>
 </div>
 
 ###
@@ -115,3 +115,7 @@ I'm passionate about AI, machine learning, automation, and building technology t
 </div>
 
 <p align="center"><b>367 repository commits</b> across 13 public and private repositories <br><sub>All authors · repository audit snapshot, December 19, 2026</sub></p>
+
+<div align="center">
+  <img src="./assets/arcade-orb.svg" width="360" alt="Standalone arcade-style animation" />
+</div>
