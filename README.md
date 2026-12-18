@@ -1,5 +1,5 @@
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&theme=cobalt" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=185&section=header&text=Srujan%20Pawar&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=AI%20%2F%20ML%20%7C%20Automation%20%7C%20Development&descSize=17&descAlignY=55" />
 
 <h1 align="left">Hey, I'm Srujan! 👋</h1>
 
@@ -14,8 +14,6 @@ I'm passionate about AI, machine learning, automation, and building technology t
 - Generative AI & LLM Applications
 - Computer Vision & NLP
 - AI-powered Product Development
-
-<p align="left"><i>Curiosity drives me. Building is how I learn.</i></p>
 
 ###
 
@@ -79,7 +77,7 @@ I'm passionate about AI, machine learning, automation, and building technology t
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
   <img width="12" />
@@ -88,6 +86,22 @@ I'm passionate about AI, machine learning, automation, and building technology t
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="Jupyter" />
+</div>
+
+###
+
+<h2 align="left">☁️ Cloud, Deployment & Automation</h2>
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=vercel,githubactions,postman&theme=dark" height="40" alt="Vercel, GitHub Actions, Postman" />
+</div>
+
+<p align="left"><b>Currently exploring:</b></p>
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=gcp&theme=dark" height="40" alt="Google Cloud" />
+  <img width="8" />
+  <img src="https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" height="28" alt="n8n" />
 </div>
 
 ###
@@ -107,22 +121,12 @@ I'm passionate about AI, machine learning, automation, and building technology t
 
 ###
 
-<h2 align="left">👾 Contribution Arcade</h2>
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/pacman-output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Srujann31/Srujann31/pacman-output/pacman-contribution-graph.svg">
-</picture>
-
-###
-
 <h2 align="left">🐍 Contribution Snake</h2>
 
 <picture data-importer="snake">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg">
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg?v=2">
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg?v=2">
 </picture>
 
 ###
@@ -133,4 +137,4 @@ I'm passionate about AI, machine learning, automation, and building technology t
 
 ###
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&theme=cobalt" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=85&section=footer" />
