@@ -116,6 +116,11 @@ I'm passionate about AI, machine learning, automation, and building technology t
 
 <p align="center"><b>367 repository commits</b> across 13 public and private repositories <br><sub>All authors · repository audit snapshot, December 19, 2026</sub></p>
 
+
 <div align="center">
-  <img src="./assets/arcade-orb.svg" width="360" alt="Standalone arcade-style animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Srujann31/Srujann31/snake-output/snake.svg" width="100%">
+  </picture>
 </div>
